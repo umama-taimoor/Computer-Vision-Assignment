@@ -24,24 +24,10 @@ Computer Vision image classification comparing Dense RootSIFT Bag of Visual Word
 
 ## RESULTS
 # Assignment 1:
-Visual Words (K)      Accuracy                Precision               Recall               F1-Score 
-10                  0.3793 ± 0.0672         0.3608 ± 0.0854        0.3734 ± 0.0666      0.3413 ± 0.0763
-50                  0.5440 ± 0.0567         0.5480 ± 0.0577        0.5437 ± 0.0560      0.5410 ± 0.0568
-100                 0.5767 ± 0.0514         0.5825 ± 0.0574        0.5755 ± 0.0508      0.5730 ± 0.0526
-200                 0.6040 ± 0.0665         0.6132 ± 0.0678        0.6041 ± 0.0665      0.6020 ± 0.0669
-400                 0.6067 ± 0.0663         0.6118 ± 0.0687        0.6070 ± 0.0655      0.6046 ± 0.0675
-
-The greatest accuracy was achieved with 400 words.
+<img width="1125" height="228" alt="image" src="https://github.com/user-attachments/assets/6c4c33b6-c786-4e4d-983b-aeefbee29bc7" />
 
 # Assignment 2
-Model ID (1K / 22K)                Emb. Dim        Accuracy                Precision            Recall             F1-Score 
-densenet121.ra_in1k                 1024        0.9427 ± 0.0177        0.9470 ± 0.0158      0.9428 ± 0.0175    0.9429 ± 0.0174
-convnext_small.fb_in22k_ft_in1k     768         0.9780 ± 0.0154        0.9794 ± 0.0145      0.9779 ± 0.0152    0.9780 ± 0.0154
-efficientnet_b0.ra_in1k             1280        0.9527 ± 0.0209        0.9568 ± 0.0190      0.9530 ± 0.0205    0.9530 ± 0.0208
-mobilenetv3_large_100.ra_in1k       1280        0.9627 ± 0.0202        0.9652 ± 0.0189      0.9629 ± 0.0197    0.9628 ± 0.0200
-resnet101.a1h_in1k                  2048        0.9387 ± 0.0339        0.9475 ± 0.0274      0.9387 ± 0.0339    0.9393 ± 0.0336
-
-convnext_small.fb_in22k_ft_in1k achieved the greatest accuracy i.e. 97.8%
+<img width="1684" height="232" alt="image" src="https://github.com/user-attachments/assets/31cfd7fb-4f75-432e-9d90-bc3cbaaf0c7a" />
 
 # Usage Instructions
 (the code was run on google colab)
