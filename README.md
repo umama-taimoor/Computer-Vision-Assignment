@@ -1,4 +1,3 @@
-<img width="1106" height="229" alt="image" src="https://github.com/user-attachments/assets/b4824efe-fcb9-4a00-b73a-0cf969e713d6" /># Computer-Vision-Assignment
 Computer Vision image classification comparing Dense RootSIFT Bag of Visual Words (BoVW) against 5 pre-trained ImageNet-1K/22K vision models using Linear SVMs and 5×5 Repeated Stratified Cross-Validation on the Pizza, Steak, Sushi dataset.
 
 ## METHODOLOGY
@@ -45,10 +44,11 @@ resnet101.a1h_in1k                  2048        0.9387 ± 0.0339        0.9475 �
 convnext_small.fb_in22k_ft_in1k achieved the greatest accuracy i.e. 97.8%
 
 # Usage Instructions
+(the code was run on google colab)
 1. Install dependencies
    pip install -r requirements.txt
 2. Configure Dataset Paths:
-Update TRAIN_DIR, TEST_DIR, and OUTPUT_DIR at the top of assignment1_bovw.py and assignment2_pretrained_encodings.py to point to your local or Google Drive train/ and test/ folders.
+Update TRAIN_DIR, TEST_DIR, and OUTPUT_DIR at the top of 23P0010_Assignment1_CV.py and 23P0010_Assignment2_CV.py to point to your local or Google Drive train/ and test/ folders.
 3. Run Assignment 1 (Dense SIFT BoVW):
    python 23P0010_Assignment1_CV.py
 4. Run Assignment 2 (Pre-trained CNN Encodings):
